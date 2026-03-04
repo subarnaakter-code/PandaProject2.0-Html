@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Panda Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<style>
+ *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#f5f5f5;
+  padding:20px 60px;
+}
+
+/* Header */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+.logo{
+  font-weight:700;
+  font-size:22px;
+}
+
+.menu{
+  font-size:24px;
+  cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#f8dede;
+  padding:40px;
+  border-radius:15px;
+  margin-bottom:40px;
+}
+
+.hero-text h1{
+  font-size:32px;
+  margin-bottom:15px;
+}
+
+.hero-text p{
+  margin-bottom:15px;
+  color:#555;
+}
+
+.hero-text h2{
+  color:#ff007f;
+  margin-bottom:15px;
+}
+
+.hero-text button{
+  background:#ff007f;
+  color:#fff;
+  border:none;
+  padding:10px 20px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.hero-img img{
+  width:300px;
+}
+
+/* Categories */
+.categories h2{
+  margin-bottom:20px;
+}
+
+.category-box{
+  display:flex;
+  gap:20px;
+  margin-bottom:40px;
+}
+
+.cat{
+  flex:1;
+  padding:25px;
+  color:#fff;
+  font-weight:600;
+  text-align:center;
+  border-radius:10px;
+}
+
+.watch{background:orange;}
+.bag{background:#ff007f;}
+.shoes{background:blue;}
+
+/* Products */
+.products{
+  margin-bottom:50px;
+}
+
+.products h2{
+  margin-bottom:20px;
+}
+
+.product-container{
+  display:flex;
+  gap:20px;
+}
+
+.card{
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  flex:1;
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:contain;
+  margin-bottom:15px;
+}
+
+.card h3{
+  margin-bottom:10px;
+}
+
+.card p{
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.card button{
+  background:black;
+  color:#fff;
+  border:none;
+  padding:8px 18px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* Subscribe */
+.subscribe{
+  background:#f8dede;
+  padding:50px;
+  text-align:center;
+  border-radius:15px;
+}
+
+.subscribe h2{
+  margin-bottom:10px;
+}
+
+.subscribe p{
+  margin-bottom:20px;
+  color:#555;
+}
+
+.input-box{
+  display:flex;
+  justify-content:center;
+}
+
+.input-box input{
+  padding:10px;
+  width:300px;
+  border:none;
+  border-radius:5px 0 0 5px;
+}
+
+.input-box button{
+  padding:10px 20px;
+  border:none;
+  background:#ff007f;
+  color:#fff;
+  border-radius:0 5px 5px 0;
+  cursor:pointer;
+}
+</style>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+    <img src="/panda/logo.png" alt="/panda/logo.png" /></div>
+    <div class="menu">☰</div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Mi LED TV 4A PRO 32</h1>
+      <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+      <h2>$1289</h2>
+      <button>BUY NOW</button>
+    </div>
+    <div class="hero-img">
+     <img src="/panda/hero-tv.png" alt="" />
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <h2>Categories</h2>
+    <div class="category-box">
+      <div class="cat watch">Watch</div>
+      <div class="cat bag">Bag</div>
+      <div class="cat shoes">Shoes</div>
+    </div>
+  </section>
+
+  <!-- Shoes Section -->
+  <section class="products">
+    <h2>Shoes</h2>
+    <div class="product-container">
+      <div class="card">
+        <img src="/panda/shoe-1.png">
+        <h3>Reebok Dart Men’s Shoes</h3>
+        <p>$1289</p>
+        <button>BUY NOW</button>
+      </div>
+
+      <div class="card">
+        <img src="/panda/shoe-2.png">
+        <h3>Reebok Pump</h3>
+        <p>$799</p>
+        <button>BUY NOW</button>
+      </div>
+
+      <div class="card">
+        <img src="/panda/shoe-3.png">
+        <h3>Reebok All Terrain</h3>
+        <p>$699</p>
+        <button>BUY NOW</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Backpack Section -->
+  <section class="products">
+    <h2>Backpack</h2>
+    <div class="product-container">
+      <div class="card">
+        <img src="/panda/bag-1.png">
+        <h3>Ison Backpack</h3>
+        <p>$1289</p>
+        <button>BUY NOW</button>
+      </div>
+
+      <div class="card">
+        <img src="/panda/bag-2.png">
+        <h3>Biaowang Backpack</h3>
+        <p>$799</p>
+        <button>BUY NOW</button>
+      </div>
+
+      <div class="card">
+        <img src="/panda/bag-3.png">
+        <h3>Dxyizu WS54 Smart</h3>
+        <p>$699</p>
+        <button>BUY NOW</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section class="subscribe">
+    <h2>LET'S STAY IN TOUCH</h2>
+    <p>Get updates on sales specials and more</p>
+    <div class="input-box">
+      <input type="email" placeholder="Enter your email">
+      <button>Send</button>
+    </div>
+  </section>
+
+</body>
+</html>
