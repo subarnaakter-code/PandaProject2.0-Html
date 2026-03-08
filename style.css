@@ -1,3 +1,214 @@
-body {
-    font-size: 15pt;
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+ 
+}
+.container{
+  background-color: white;
+  height: 100%;
+  width: 100%;
+  padding: 20px;
+}
+.header{
+  background-color:white;
+  height: 30px;
+  width: 900px;
+  
+  display: flex;
+  justify-content: space-between;
+  
+}
+.menu{
+  background-color: pink;
+  padding: 20px;
+  height: 200px;
+  width: 900px;
+  display: flex;
+  align-items: center;
+}
+.price{
+  color:deeppink;
+}
+.banner-button{
+  background-color: deeppink;
+  color:white;
+  border: none ;
+  width: 70px;
+  height: 20px;
+}
+.hits{
+  height: 100px;
+  width: 200px;
+  display: flex;
+  justify-content: center;
+}
+.aside{
+  height: 100%;
+  width: 100%;
+  
+  
+  
+  
+}
+.image-box{
+  height: 30px;
+  width: 50px;
+  
+  display: flex;
+  justify-content: center;
+  
+  
+}
+.common{
+  
+  height: 150px;
+  width: 96%;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+.watch{
+  height: 100%;
+  padding: 20px;
+  background-color: orange;
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  
+}
+.bag{
+  height: 100%;
+  padding: 20px;
+  width: 300px;
+  background-color: deeppink;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+.shoes{
+  height: 100%;
+  padding: 20px;
+  width: 300px;
+  background-color: blue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  
+}
+.a{
+  height: 30px;
+  width: 50px;
+  background-color: deeppink;
+  display: flex;
+  justify-content: flex-end;
+}
+.b{
+  
+  
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+}
+.c{
+ 
+  height: auto;
+  width: 300px;
+border: solid;
+}
+.d{
+  
+  height: auto;
+  width: 300px;
+  border: solid;
+}
+.e{
+  height: auto;
+  width: 300px;
+  border: solid;
+}
+.image{
+  padding: 10px;
+  height: 100%;
+  width: 250px;
+  text-align: center;
+  justify-content: center;
+}
+.shoe-btn{
+ 
+  background-color:black;
+  color:white;
+  padding: 10px 20px;
+  border: none;
+  text-align: center;
+  margin-bottom: 20px
+}
+.f{
+  
+  height: 500px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  
+}
+.g{
+  
+  height: 100%;
+  width: 300px;
+  border: solid;
+}
+.h{
+  
+height: 100%;
+width: 300px;
+border: solid;
+}
+.i{
+ 
+  height: 100%;
+  width: 300px;
+  border: solid;
+}
+.bag-btn{
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  border:none;
+}
+.santo{
+  background-color: pink;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  gap:20px;
+ justify-content: center;
+  align-items: center;
+  padding: 100px 150px;
+}
+.santo h1{
+  text-transform:uppercase;
+}
+.santo p{
+  margin: 10px 0;
+  color: gray;
+}
+.santo form{
+  display: flex;
+}
+#email{
+  padding: 10px;
+  border:none;
+  border-radius: 5px 0 0 5px;
+}
+.btn-send{
+  width: 70px;
+  border: none;
+  color: white;
+  background-color: deeppink;
 }
